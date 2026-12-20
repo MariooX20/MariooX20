@@ -1,5 +1,5 @@
 # 💫 About Me:
-🛠️ I’m currently working on: ASP.NET Core Web APIs + SQL Server <br>🤝 I’m looking to collaborate on: .NET backend / Full-stack projects <br>🌱 I’m currently learning: React <br>💬 Ask me about: ASP.NET Core, EF Core, REST APIs, SQL, JWT<br>⚡ Fun fact: Clean code addict 😄<br><br>
+🛠️ I’m currently working on: React +Express <br>🤝 I’m looking to collaborate on: Full-stack projects <br>🌱 I’m currently learning: Ai Automation <br>⚡ Fun fact: Clean code addict 😄<br><br>
 
 
 ## 🌐 Socials:
